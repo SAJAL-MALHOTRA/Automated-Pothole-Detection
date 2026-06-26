@@ -1,0 +1,11 @@
+# Ignore videos and images
+*.mp4
+*.mov
+pothole_reports/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# (Optional) Ignore the model file if it's huge
+*.pt
